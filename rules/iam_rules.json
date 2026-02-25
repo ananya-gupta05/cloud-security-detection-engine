@@ -1,0 +1,120 @@
+[
+  {
+    "rule_id": "IAM-001",
+    "conditions": {
+      "eventName": "CreateUser",
+      "userType": "Root"
+    },
+    "risk": 8
+  },
+  {
+    "rule_id": "IAM-002",
+    "conditions": {
+      "eventName": "CreateUser"
+    },
+    "risk": 5
+  },
+  {
+    "rule_id": "IAM-003",
+    "conditions": {
+      "eventName": "CreateAccessKey",
+      "userType": "Root"
+    },
+    "risk": 10
+  },
+  {
+    "rule_id": "IAM-004",
+    "conditions": {
+      "eventName": "CreateAccessKey"
+    },
+    "risk": 9
+  },
+  {
+    "rule_id": "IAM-005",
+    "conditions": {
+      "eventName": "DeleteAccessKey"
+    },
+    "risk": 6
+  },
+  {
+    "rule_id": "IAM-006",
+    "conditions": {
+      "eventName": "DeactivateMFADevice"
+    },
+    "risk": 10
+  },
+  {
+    "rule_id": "IAM-007",
+    "conditions": {
+      "eventName": "AttachUserPolicy"
+    },
+    "risk": 7
+  },
+  {
+    "rule_id": "IAM-008",
+    "conditions": {
+      "eventName": "PutUserPolicy"
+    },
+    "risk": 7
+  },
+  {
+    "rule_id": "IAM-009",
+    "conditions": {
+      "eventName": "AttachRolePolicy"
+    },
+    "risk": 7
+  },
+  {
+    "rule_id": "IAM-010",
+    "conditions": {
+      "eventName": "UpdateAssumeRolePolicy"
+    },
+    "risk": 8
+  },
+  {
+    "rule_id": "IAM-011",
+    "conditions": {
+      "eventName": "DeleteTrail"
+    },
+    "risk": 10
+  },
+  {
+    "rule_id": "IAM-012",
+    "conditions": {
+      "eventName": "StopLogging"
+    },
+    "risk": 9
+  },
+  
+  {
+   "rule_id": "IP-001",
+   "conditions": {
+     "newSourceIP": true
+   },
+   "risk": 4
+  },
+  {
+  "rule_id": "IP-002",
+  "conditions": {
+    "newSourceIP": true,
+    "userType": "Root"
+  },
+  "risk": 7
+},
+{
+  "rule_id": "RATE-001",
+  "conditions": {
+    "eventBurst": true
+  },
+  "risk": 6
+},
+{
+  "rule_id": "RATE-002",
+  "conditions": {
+    "eventBurst": true,
+    "eventName": "CreateAccessKey"
+  },
+  "risk": 9
+}
+
+]
